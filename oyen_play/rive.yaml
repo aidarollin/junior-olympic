@@ -1,0 +1,5 @@
+name: Oyen_Play
+logs:
+  file: build/rive.log
+  problems: build/problems.log
+main: "Oyen Play"
